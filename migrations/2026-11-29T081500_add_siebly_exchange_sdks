@@ -1,0 +1,8 @@
+-- Siebly: open source (MIT) JavaScript and TypeScript SDKs for exchange REST APIs and WebSockets.
+repadd Bybit https://github.com/sieblyio/bybit-api #sdk
+repadd OKX https://github.com/sieblyio/okx-api #sdk
+repadd Bitget https://github.com/sieblyio/bitget-api #sdk
+repadd Gate.IO https://github.com/sieblyio/gateio-api #sdk
+repadd Coinbase https://github.com/sieblyio/coinbase-api #sdk
+repadd "KuCoin Shares" https://github.com/sieblyio/kucoin-api #sdk
+repadd "Huobi Token" https://github.com/sieblyio/htx-api #sdk
