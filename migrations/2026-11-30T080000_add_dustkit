@@ -1,0 +1,2 @@
+-- Add DustKit (https://fei36bot.github.io/dustkit/) to BNB Chain
+repadd "BNB Chain" https://github.com/fei36bot/dustkit
