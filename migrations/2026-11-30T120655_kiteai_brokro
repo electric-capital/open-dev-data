@@ -1,0 +1,3 @@
+-- Add Brokro, a procurement desk for AI agents that buys from x402 merchants
+-- under an owner-approved Kite Agent Passport allowance (SERV Hackathon 02, Kite track).
+repadd KiteAI https://github.com/mrnetwork0001/Brokro
