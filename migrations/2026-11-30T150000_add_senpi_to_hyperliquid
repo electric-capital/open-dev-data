@@ -1,0 +1,6 @@
+-- Senpi: non-custodial AI trading agent for Hyperliquid perps (https://senpi.ai)
+-- Open-source agent skills and strategy templates, a plugin and MCP server reference for AI tools, and a whale tracker
+repadd Hyperliquid https://github.com/Senpi-ai/senpi-skills #developer-tool
+repadd Hyperliquid https://github.com/Senpi-ai/senpi-plugin #developer-tool
+repadd Hyperliquid https://github.com/Senpi-ai/senpi-mcp #developer-tool
+repadd Hyperliquid https://github.com/Senpi-ai/hyperliquid-whale-tracker #developer-tool
