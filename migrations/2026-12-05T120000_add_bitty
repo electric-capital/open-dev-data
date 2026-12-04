@@ -1,0 +1,17 @@
+-- Bitty: a self-custody smart contract wallet (vault) whose onchain rules a stolen key can't break:
+-- a security delay on risk-increasing changes, whitelisted payees and guard-enforced allowlists.
+-- Live on Ethereum, Base, Arbitrum, BNB Chain, Robinhood Chain and Tron. https://bitty.io
+-- BittyIO/vault-contracts was renamed to BittyIO/vault.
+repmov https://github.com/BittyIO/vault-contracts https://github.com/BittyIO/vault
+ecoadd Bitty
+ecocon Ethereum Bitty
+ecocon Base Bitty
+ecocon Arbitrum Bitty
+ecocon "BNB Chain" Bitty
+ecocon "Robinhood Chain" Bitty
+ecocon Tron Bitty
+repadd Bitty https://github.com/BittyIO/vault #protocol
+repadd Bitty https://github.com/BittyIO/guard #protocol
+repadd Bitty https://github.com/BittyIO/protocol-store #protocol
+repadd Bitty https://github.com/BittyIO/mobile #wallet
+repadd Bitty https://github.com/BittyIO/vault-skills #developer-tool
