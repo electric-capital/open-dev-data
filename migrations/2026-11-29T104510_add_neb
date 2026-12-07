@@ -1,0 +1,4 @@
+-- NEB (Neural Engine Byte): proof-of-work Layer 1, live since November 18, 2026.
+-- Website: https://neuralenginebyte.org
+ecoadd NEB
+repadd NEB https://github.com/SilasEigen/neb #protocol
