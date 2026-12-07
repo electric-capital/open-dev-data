@@ -1,0 +1,19 @@
+-- URnetwork: decentralized privacy network (open source, MPL-2.0). Payments in USDC on Solana;
+-- provider rewards on Bittensor subnet 25.
+ecoadd URnetwork
+ecocon Solana URnetwork
+ecocon Bittensor URnetwork
+repadd URnetwork https://github.com/urnetwork/protocol #protocol
+repadd URnetwork https://github.com/urnetwork/connect #protocol
+repadd URnetwork https://github.com/urnetwork/server #protocol
+repadd URnetwork https://github.com/urnetwork/sdk #protocol
+repadd URnetwork https://github.com/urnetwork/android
+repadd URnetwork https://github.com/urnetwork/apple
+repadd URnetwork https://github.com/urnetwork/windows
+repadd URnetwork https://github.com/urnetwork/linux
+repadd URnetwork https://github.com/urnetwork/extension
+repadd URnetwork https://github.com/urnetwork/proxy
+repadd URnetwork https://github.com/urnetwork/sdk-swift #sdk
+repadd URnetwork https://github.com/urnetwork/warp #developer-tool
+repadd URnetwork https://github.com/urnetwork/build #developer-tool
+repadd URnetwork https://github.com/urnetwork/localizations #developer-tool
