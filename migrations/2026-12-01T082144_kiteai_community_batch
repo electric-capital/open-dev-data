@@ -1,0 +1,17 @@
+-- Added KiteAI ecosystem repositories
+repadd KiteAI https://github.com/vikpande/kite_voting_dapp
+repadd KiteAI https://github.com/Tools-touch/kiteAI-web
+repadd KiteAI https://github.com/Tools-touch/KiteAI-X402-Wrapper
+repadd KiteAI https://github.com/wilsonqc223/kite-x402-client
+repadd KiteAI https://github.com/xuexueligao/errandkite
+repadd KiteAI https://github.com/qiaopengjun5162/kite-x402-reconciler
+repadd KiteAI https://github.com/Lukeknow0/kite-x402-budget-guard
+repadd KiteAI https://github.com/doggiek/kite-discovery-check
+repadd KiteAI https://github.com/mia03ther/kite-x402-chaos-lab
+repadd KiteAI https://github.com/142y/kite-settlement-preflight
+repadd KiteAI https://github.com/JackCC703/kite-rpc-health
+repadd KiteAI https://github.com/Niri7981/kite-x402-watch
+repadd KiteAI https://github.com/chengchengjiang2003-gif/kite-x402-doctor
+repadd KiteAI https://github.com/wqbcs/kite-x402-recon
+repadd KiteAI https://github.com/doge-th/kite-rpc-doctor
+repadd KiteAI https://github.com/EzraSheep/kite-x402-compat
