@@ -1,0 +1,4 @@
+-- SODAX (https://sodax.com): official gosodax repos not yet in the taxonomy
+repadd Stellar https://github.com/gosodax/sodax-mcp #developer-tool
+repadd ICON https://github.com/gosodax/sodax-mcp #developer-tool
+repadd Solana https://github.com/gosodax/sodax-solana-swap-template #developer-tool
