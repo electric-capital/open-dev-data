@@ -1,0 +1,21 @@
+-- Blockle: a post-quantum proof-of-work layer 1 (https://blockle.org).
+-- Transactions are signed with ML-DSA-44 (FIPS 204), the NIST-standardised
+-- lattice signature, rather than secp256k1, and shielded transfers are
+-- STARK-proved over Winterfell with Rescue-Prime commitments. There is no
+-- elliptic curve in consensus. Blocks arrive by AuxPoW from ten independent
+-- proof-of-work lanes, each with its own LWMA difficulty. Mainnet is live.
+--
+-- Submitted by the project (Blocklechain).
+--
+-- Modelling notes for the reviewer:
+--  * Blockle is an independent layer 1, not a sub-ecosystem of the chains it
+--    merge-mines from, so no ecocon is added. Attributing it under Bitcoin
+--    would overstate those ecosystems' repo counts.
+--  * Distinct from the existing "Blockless" ecosystem; unrelated projects.
+--  * Blocklechain/blockle is a monorepo — the Rust node and consensus, four
+--    wallets over one shared ML-DSA signer, a pool deployment system, the SDK
+--    and an MCP server — hence the #wallet and #sdk tags alongside #protocol.
+--    The account's other public repositories are forks, or firmware and game
+--    code with no blockchain component, and are deliberately not submitted.
+ecoadd Blockle
+repadd Blockle https://github.com/Blocklechain/blockle #protocol #wallet #sdk
