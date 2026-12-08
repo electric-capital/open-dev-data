@@ -1,0 +1,51 @@
+-- Base (chain id 8453): 46 repositories of builders HEY Research Lab lists as Verified Builders on Base.
+-- From HEY's public builder record (https://heyresearch.xyz), 2026-12-08: official GitHub repositories of projects
+-- with contract evidence on Base (a verified contract the project names on its own site or docs, or one its own
+-- deployment record names and HEY read on chain), minus repositories this taxonomy files under another project's
+-- ecosystem, minus multichain integrators, and no forks. Nothing here is an endorsement.
+repadd Base https://github.com/0xIntuition/intuition-beta-contracts
+repadd Base https://github.com/0xIntuition/intuition-contracts-v0.1
+repadd Base https://github.com/0xIntuition/intuition-identifier
+repadd Base https://github.com/0xIntuition/packages
+repadd Base https://github.com/4mica-Network/4mica
+repadd Base https://github.com/almoloo/handler
+repadd Base https://github.com/AmanaDefi/Amana-monorepo
+repadd Base https://github.com/basecardteam/basecard-contract
+repadd Base https://github.com/blazephoenixxyz-crypto/blazephoenix-hermes-plugin
+repadd Base https://github.com/chainbills/chainbills
+repadd Base https://github.com/cowdao-grants/cow-shed
+repadd Base https://github.com/delvtech/hyperdrive
+repadd Base https://github.com/equilibria-xyz/perennial-v2
+repadd Base https://github.com/EtherTW/RoyaltyAutoClaim
+repadd Base https://github.com/Figu3/diem-relay
+repadd Base https://github.com/Frankencoin-ZCHF/FrankenCoin
+repadd Base https://github.com/GiveProtocolFoundation/give-protocol-contracts
+repadd Base https://github.com/hoolibear/payusdc-contracts
+repadd Base https://github.com/InsideSucces/mysounds-contract
+repadd Base https://github.com/kerne-protocol/honesty-index-mcp
+repadd Base https://github.com/kerne-protocol/stock-quote-agent
+repadd Base https://github.com/LedgityLabs/LedgityYield
+repadd Base https://github.com/m0-platform/evm-m-extensions
+repadd Base https://github.com/mahaxyz/contracts
+repadd Base https://github.com/mahaxyz/docs
+repadd Base https://github.com/mahaxyz/maha.xyz
+repadd Base https://github.com/MakinaHQ/makina-x
+repadd Base https://github.com/mizuki0x/kamiyo-protocol
+repadd Base https://github.com/Num-Finance/NumToken
+repadd Base https://github.com/osero-io/osero-spells
+repadd Base https://github.com/parallel-protocol/parallel-core
+repadd Base https://github.com/QuipNetwork/hashsigs-solidity
+repadd Base https://github.com/raouf2ouf/naumachy
+repadd Base https://github.com/Reactive-Network/system-smart-contracts
+repadd Base https://github.com/reserve-protocol/react-zapper
+repadd Base https://github.com/rootp1/dithub
+repadd Base https://github.com/salva-Nexus/SALVA-V2
+repadd Base https://github.com/Stella112/Allowance
+repadd Base https://github.com/sunnyside-io/privacy-boost-protocol
+repadd Base https://github.com/tatashandharu15/onchain
+repadd Base https://github.com/unodev-core/restake-router-defi
+repadd Base https://github.com/VerioLabs/verio-protocol
+repadd Base https://github.com/xWerk/contracts
+repadd Base https://github.com/ygtdmn/muri-protocol
+repadd Base https://github.com/zkp2p/peer-cli
+repadd Base https://github.com/zkproofport/circuits
