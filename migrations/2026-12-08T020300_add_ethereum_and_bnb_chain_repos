@@ -1,0 +1,15 @@
+-- Ethereum (chain id 1): 5 repositories of builders HEY Research Lab lists as Verified Builders on Ethereum.
+-- From HEY's public builder record (https://heyresearch.xyz), 2026-12-08: each repository's own deployment record
+-- names contracts that HEY found created on Ethereum mainnet (the transaction receipt read on chain 1) and whose
+-- source is published. No forks; nothing here is an endorsement.
+repadd Ethereum https://github.com/3FLabs/facilitators
+repadd Ethereum https://github.com/lucadonnoh/wen200m
+repadd Ethereum https://github.com/sera-cx/orderbook-contract-v2
+repadd Ethereum https://github.com/SHIFT-NebulaLabs/shift-core-v2
+repadd Ethereum https://github.com/vetro-protocol/vetro-contracts
+-- BNB Chain (BNB Smart Chain, chain id 56): 2 repositories of builders HEY Research Lab lists as Verified Builders there.
+-- From HEY's public builder record (https://heyresearch.xyz), 2026-12-08: each repository's own deployment record
+-- names contracts that HEY found created on chain 56 (the transaction receipt read on chain) with source on Sourcify.
+-- No forks; nothing here is an endorsement.
+repadd "BNB Chain" https://github.com/faisalridhomp/agent-id-hub
+repadd "BNB Chain" https://github.com/Onegeex/imoleagent-id
