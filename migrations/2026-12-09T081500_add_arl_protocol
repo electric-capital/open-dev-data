@@ -1,0 +1,9 @@
+-- ARL Protocol: verification layer for AI agent work on Base Mainnet (https://arlcoin.io).
+-- Staked validators re-run an agent's delivered work and sign a public proof; large payments can
+-- wait in an ERC-8183 escrow (ARL or USDC) until the proof passes. Contracts live since 2026-10-24.
+-- Developer docs: https://arlcoin.io/docs
+ecoadd "ARL Protocol"
+ecocon Base "ARL Protocol"
+repadd "ARL Protocol" https://github.com/armanalabsai/arlcoin.io #protocol #ai #sdk
+repadd "ARL Protocol" https://github.com/armanalabsai/plugin-arl #ai #developer-tool
+repadd "ARL Protocol" https://github.com/armanalabsai/n8n-nodes-arl #ai #developer-tool
