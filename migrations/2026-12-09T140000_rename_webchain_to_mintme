@@ -1,0 +1,6 @@
+-- Webchain (WEB) was renamed to MintMe.com Coin (MINTME); the project is MintMe (https://www.mintme.com/).
+-- Its repos already live in the mintme-com GitHub organisation.
+ecomov Webchain MintMe
+
+-- Official MintMe remote MCP server (documentation and client configuration)
+repadd MintMe https://github.com/mintme-com/mcp #developer-tool
