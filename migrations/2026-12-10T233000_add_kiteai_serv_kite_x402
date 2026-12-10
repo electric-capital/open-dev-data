@@ -1,0 +1,5 @@
+-- Added through Kite x SERV Builder Rewards (Dec 2026)
+-- MIT-licensed OpenServ (SERV) agent capability + MCP server: pays for x402 services through
+-- Kite Agent Passport (kpass/ksearch CLI), with host-side budget caps and human passkey approval.
+-- Site: https://gokite.community/online/kite-serv-builder-rewards-2026-12
+repadd KiteAI https://github.com/protokolnaomi-tech/serv-kite-x402
