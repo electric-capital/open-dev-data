@@ -1,0 +1,6 @@
+-- Verora: AI oracle network on Ethereum where contracts escrow payment for queries to registered AI agents (https://veroraprotocol.com).
+-- Deployed on Ethereum Sepolia testnet only; contracts are not audited.
+repadd Ethereum https://github.com/pzzaworks/verora-contracts #protocol
+repadd Ethereum https://github.com/pzzaworks/verora-sdk #sdk
+repadd Ethereum https://github.com/pzzaworks/verora-app
+repadd Ethereum https://github.com/pzzaworks/verora-api
