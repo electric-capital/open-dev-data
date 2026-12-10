@@ -1,0 +1,5 @@
+-- SpendGuard for SERV + Kite: deterministic pre-payment guard for AI
+-- agents (price-drift, payee-pin, cap and split-payment refusals
+-- before signing) with SERV Graph intent checks and x402 settlement
+-- on Kite. Built for the Kite x SERV Builder Rewards program.
+repadd KiteAI https://github.com/georgeonweb3/kite-serv-guard
