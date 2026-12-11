@@ -1,0 +1,5 @@
+-- Slay Money: one app for prediction markets on Polymarket and Hyperliquid HIP-4. https://www.slay.money
+-- krn-gill/slay-predict-agent-kit (MIT): agent skill, MCP client configs and examples for searching,
+-- quoting and trading Polymarket and Hyperliquid HIP-4 markets through Slay's API and remote MCP server.
+repadd Polymarket https://github.com/krn-gill/slay-predict-agent-kit #developer-tool #ai
+repadd Hyperliquid https://github.com/krn-gill/slay-predict-agent-kit #developer-tool #ai
