@@ -1,0 +1,5 @@
+-- goton (https://goton.fun): a token launchpad built on a Uniswap v4 hook, live on Robinhood Chain,
+-- Arc and Elysium since 2026-12-08. Public contracts and SDK; HEY Research Lab Verified Builder
+-- (https://heyresearch.xyz/project/goton). Fees tracked on DefiLlama.
+repadd "Robinhood Chain" https://github.com/Goton-Labs/launchpad #protocol
+repadd Uniswap https://github.com/Goton-Labs/launchpad #protocol
