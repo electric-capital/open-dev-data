@@ -3,5 +3,11 @@ repadd Base https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
 repadd "BNB Chain" https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
 repadd Ink https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
 repadd "Robinhood Chain" https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
+repadd Ethereum https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
+repadd Polygon https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
+repadd Avalanche https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
+repadd Monad https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
+repadd Hyperliquid https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
+repadd Worldcoin https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
 repadd Uniswap https://github.com/maxxingdotad/maxxing-contracts #protocol #defi
 repadd Base https://github.com/maxxingdotad/maxxing-wallet #wallet #sdk
