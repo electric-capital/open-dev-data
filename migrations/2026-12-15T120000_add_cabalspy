@@ -1,0 +1,12 @@
+-- CabalSpy: real-time data API for labeled crypto wallets (KOL, smart money, whales) on Solana, Base,
+-- Ethereum, BNB Chain, Robinhood Chain and Elysium. Website: https://www.cabalspy.xyz  Docs: https://docs.cabalspy.xyz
+-- Open-source SDKs (MIT) and MCP server for AI agents.
+repadd Solana https://github.com/CabalSpy/cabalspy-js #sdk #developer-tool #typescript
+repadd Solana https://github.com/CabalSpy/cabalspy-python #sdk #developer-tool
+repadd Solana https://github.com/CabalSpy/cabalspy-rust #sdk #developer-tool #rust
+repadd Solana https://github.com/CabalSpy/CabalSpy-MCP-Server #ai #developer-tool
+repadd Solana https://github.com/CabalSpy/kol-api #developer-tool
+repadd Base https://github.com/CabalSpy/cabalspy-js #sdk #developer-tool #typescript
+repadd Base https://github.com/CabalSpy/cabalspy-x402 #sdk #ai #developer-tool
+repadd Ethereum https://github.com/CabalSpy/cabalspy-js #sdk #developer-tool #typescript
+repadd "Robinhood Chain" https://github.com/CabalSpy/cabalspy-js #sdk #developer-tool #typescript
