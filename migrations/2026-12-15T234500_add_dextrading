@@ -1,0 +1,11 @@
+-- DexTrading (https://dextrading.com): open-source agent skills (Claude and Cursor plugin) and a LangChain package
+-- for DexTrading's free read-only MCP server: copy-trading research on Solana, BNB Chain, Base and Robinhood Chain,
+-- and Hyperliquid futures copy trading.
+repadd Solana https://github.com/DexTradingApp/dextrading-skills #developer-tool
+repadd "BNB Chain" https://github.com/DexTradingApp/dextrading-skills #developer-tool
+repadd Base https://github.com/DexTradingApp/dextrading-skills #developer-tool
+repadd "Robinhood Chain" https://github.com/DexTradingApp/dextrading-skills #developer-tool
+repadd Hyperliquid https://github.com/DexTradingApp/dextrading-skills #developer-tool
+repadd Solana https://github.com/harrywalkr/langchain-dextrading #developer-tool
+repadd "BNB Chain" https://github.com/harrywalkr/langchain-dextrading #developer-tool
+repadd Base https://github.com/harrywalkr/langchain-dextrading #developer-tool
