@@ -1,0 +1,6 @@
+-- CantorFi: lending protocol on Base made of isolated vaults (Base mainnet, 0x07a49526f2Bac012d80E4659D1c4640Fac49e7c5).
+-- Website: https://www.cantorfi.xyz
+ecoadd CantorFi
+repadd CantorFi https://github.com/cantorfi/liquidation-bot #defi
+repadd CantorFi https://github.com/cantorfi/cantorfi-mcp #developer-tool
+ecocon Base CantorFi
