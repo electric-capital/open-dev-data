@@ -1,0 +1,6 @@
+-- Kaptra: Cosmos SDK layer-1 for payments by AI agents (https://kaptra.xyz).
+-- On-chain agent budgets (daily cap, allowlist, delay), x402 facilitator, MCP wallet, SDKs. Apache-2.0.
+ecoadd Kaptra
+ecocon "Cosmos Network" Kaptra
+repadd Kaptra https://github.com/kaptra-xyz/kaptra #protocol
+repadd x402 https://github.com/kaptra-xyz/kaptra
