@@ -1,0 +1,26 @@
+-- Aere Network: EVM layer 1, chain id 2800 (https://aere.network), QBFT with ten validators.
+-- Validators sign consensus with Falcon-512, with SLH-DSA in every fourth checkpoint; since block 31,992,200
+-- (2026-12-17) no consensus message carries an ECDSA signature. Post-quantum signature precompiles have been
+-- live since block 9,189,161. Two execution clients: a Besu fork and post-quantum additions to Nethermind.
+--
+-- Submitted by the project. These GitHub repositories mirror git.aere.network/aere-network, the canonical forge.
+--
+-- Modelling notes for the reviewer:
+--  * Aere Network is an independent layer 1 with its own genesis and validator set, so no ecocon is added.
+--  * The protocol, research and post-quantum tooling repositories are also added to 'Post-Quantum Cryptography'.
+ecoadd 'Aere Network'
+repadd 'Aere Network' https://github.com/AereNetwork2800/aere-node #protocol
+repadd 'Aere Network' https://github.com/AereNetwork2800/aere-client2 #protocol
+repadd 'Aere Network' https://github.com/AereNetwork2800/aere-contracts #protocol
+repadd 'Aere Network' https://github.com/AereNetwork2800/aere-research
+repadd 'Aere Network' https://github.com/AereNetwork2800/aere-docs
+repadd 'Aere Network' https://github.com/AereNetwork2800/aere-quantum
+repadd 'Aere Network' https://github.com/AereNetwork2800/sdk-js #sdk
+repadd 'Aere Network' https://github.com/AereNetwork2800/aere-cloud-sdk #sdk
+repadd 'Aere Network' https://github.com/AereNetwork2800/pqc-migration-toolkit #developer-tool
+repadd 'Aere Network' https://github.com/AereNetwork2800/aere-proof-of-software #developer-tool
+repadd 'Post-Quantum Cryptography' https://github.com/AereNetwork2800/aere-node #protocol
+repadd 'Post-Quantum Cryptography' https://github.com/AereNetwork2800/aere-client2 #protocol
+repadd 'Post-Quantum Cryptography' https://github.com/AereNetwork2800/aere-research
+repadd 'Post-Quantum Cryptography' https://github.com/AereNetwork2800/aere-quantum
+repadd 'Post-Quantum Cryptography' https://github.com/AereNetwork2800/pqc-migration-toolkit #developer-tool
