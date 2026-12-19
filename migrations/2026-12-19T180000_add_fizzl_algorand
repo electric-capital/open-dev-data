@@ -1,0 +1,3 @@
+-- Fizzl (https://fizzl.eu): x402 Doctor and presign-guard, open-source x402 safety checks with Algorand support
+repadd Algorand https://github.com/Fizzl13/x402-doctor #developer-tool
+repadd Algorand https://github.com/Fizzl13/presign-guard #developer-tool
