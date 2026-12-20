@@ -1,0 +1,19 @@
+-- Nano (XNO): established open-source Nano repositories not yet in the taxonomy
+-- Natrium: cross-platform mobile wallet for Nano (Flutter)
+repadd Nano https://github.com/appditto/natrium_wallet_flutter
+-- Natrium wallet server backend
+repadd Nano https://github.com/appditto/natrium-wallet-server
+-- Pippin: high-performance API/developer wallet for Nano
+repadd Nano https://github.com/appditto/pippin_nano_wallet
+-- Nault: client-side signing Nano web/desktop wallet (fork of NanoVault)
+repadd Nano https://github.com/Nault/Nault
+-- RsNano: full Nano node written in Rust
+repadd Nano https://github.com/rsnano-node/rsnano-node
+-- NanoLooker: Nano block explorer
+repadd Nano https://github.com/running-coder/nanolooker
+-- Nano.Community: community documentation and resources for the Nano protocol
+repadd Nano https://github.com/mistakia/nano-community
+-- nanocurrency-web: client-side JS toolkit for Nano wallets and block signing
+repadd Nano https://github.com/numsu/nanocurrency-web-js
+-- Nano Ticker: real-time Nano network health statistics
+repadd Nano https://github.com/Joohansson/nanoticker
