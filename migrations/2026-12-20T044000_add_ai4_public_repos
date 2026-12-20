@@ -1,0 +1,11 @@
+-- AI4 (The Singulant): add newly published public repositories to AI4 ecosystem
+-- ai4-constrain was already added in 2026-09-14T201500_add_ai4_ecosystem
+repadd AI4 https://github.com/TheSingulant/ai4-wallet
+repadd AI4 https://github.com/TheSingulant/ai4-gate-demo #developer-tool
+repadd AI4 https://github.com/TheSingulant/singulant-proof #developer-tool
+repadd AI4 https://github.com/TheSingulant/ai4-resolver #developer-tool
+repadd AI4 https://github.com/TheSingulant/ai4-proof-binding #protocol
+repadd AI4 https://github.com/TheSingulant/ai4-open-agentic-web
+repadd AI4 https://github.com/TheSingulant/ai4-gate-nebius #developer-tool
+repadd AI4 https://github.com/TheSingulant/ai4-pay-gate-public #developer-tool
+repadd AI4 https://github.com/TheSingulant/rulebook-muse-ember #developer-tool
