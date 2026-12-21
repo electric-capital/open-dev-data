@@ -1,0 +1,9 @@
+-- Zcash repos not yet in the taxonomy: the Zakura full node, the ZecBlock indexer,
+-- and CipherSwap, Zipher and CipherPay components.
+repadd Zcash https://github.com/zakura-core/zakura
+repadd Zcash https://github.com/Kenbak/zecblock-rust
+repadd Zcash https://github.com/Kenbak/cipherswap
+repadd Zcash https://github.com/atmospherelabs-dev/zipher-server
+repadd Zcash https://github.com/atmospherelabs-dev/cipherpay-x402
+repadd Zcash https://github.com/atmospherelabs-dev/cipherpay-shopify
+repadd Zcash https://github.com/atmospherelabs-dev/cipherpay-woocommerce
