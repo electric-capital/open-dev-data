@@ -1,0 +1,8 @@
+-- Cryptuon Research (https://github.com/cryptuon): open-source research prototypes and developer tools, MIT.
+-- No Cryptuon project has a token with value. Other Cryptuon repos are already in the taxonomy; these are the missing ones.
+repadd Solana https://github.com/cryptuon/sarpoy
+repadd Solana https://github.com/cryptuon/dfpn #protocol
+repadd Ethereum https://github.com/cryptuon/zig-evm #developer-tool
+repadd Ethereum https://github.com/cryptuon/datamgmtnode
+repadd Polymarket https://github.com/cryptuon/polybot #developer-tool
+repadd Bybit https://github.com/cryptuon/dgbit #developer-tool
