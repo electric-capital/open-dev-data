@@ -1,0 +1,3 @@
+-- Abium: an independent layer-1 network with its own node written in Rust
+ecoadd Abium
+repadd Abium https://github.com/AbiumFund/abium-chain #protocol
