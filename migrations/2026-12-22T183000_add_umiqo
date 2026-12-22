@@ -1,0 +1,4 @@
+-- UMIQO is a Layer 1 blockchain. UMIQ transfers use Ed25519 and ML-DSA-65.
+ecoadd UMIQO
+repadd UMIQO https://github.com/UQOne/UMIQO #protocol
+repadd 'Post-Quantum Cryptography' https://github.com/UQOne/UMIQO #protocol
