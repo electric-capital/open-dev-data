@@ -1,4 +1,6 @@
 ecoadd OpenServ
 repadd OpenServ https://github.com/openserv-labs/sdk
 -- Melit uses OpenServ Graph Sharding to evaluate seller offers and propose counteroffers.
+-- After an OpenServ outage, Melit retries the graph on the next negotiation.
+-- https://github.com/Agozie180/Melit/blob/main/docs/graph-sharding.md
 repadd OpenServ https://github.com/Agozie180/Melit
