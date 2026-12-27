@@ -1,0 +1,10 @@
+-- Ours: non-custodial perpetuals & meme launchpad on BNB Smart Chain (https://ours.meme)
+ecoadd Ours
+ecocon "BNB Chain" Ours
+repadd Ours https://github.com/oursmemeg-dev/ours-contracts #protocol
+repadd Ours https://github.com/oursmemeg-dev/ours-mcp #developer-tool
+repadd Ours https://github.com/oursmemeg-dev/ours-extension #wallet
+repadd Ours https://github.com/oursmemeg-dev/oursmeme-agent-skills #developer-tool
+repadd Ours https://github.com/oursmemeg-dev/agentkit-oursmeme #developer-tool
+repadd Ours https://github.com/oursmemeg-dev/elizaos-plugin-oursmeme #developer-tool
+repadd Ours https://github.com/oursmemeg-dev/create-ours-agent #developer-tool
