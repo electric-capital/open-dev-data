@@ -1,0 +1,47 @@
+-- Blockwave Labs (BWL): stablecoin settlement infrastructure and payment-evidence
+-- verification for AI agents. https://blockwavelabs.io
+--
+-- Submitted by the project (Blockwave Labs).
+--
+-- Modelling notes for the reviewer:
+--  * The company publishes its open source from the GitHub account
+--    github.com/minikwave. The Blockwave-Labs organisation holds only three
+--    2022 Keplr documentation repositories, which are already listed under
+--    Cosmos Network Stack, so the organisation is not listed a second time.
+--  * Every repository below is public, original (not a fork) and authored by
+--    Blockwave Labs. Forks and third-party partner repositories are excluded.
+--  * No ecocon: the work spans several chains (Ethereum, Base, BNB Smart
+--    Chain, Stellar, Filecoin) and most repositories are chain-agnostic
+--    tooling, so attaching them to one chain would overstate that chain's
+--    repo count, following 2026-12-05T120000_add_blockle.
+--  * Non-blockchain repositories (a draft-game planner, a dock voice demo, an
+--    HWPX document verifier, Telegram Web K design proposals) and empty
+--    repositories are not submitted.
+ecoadd "Blockwave Labs"
+repadd "Blockwave Labs" https://github.com/minikwave/verification-core #developer-tool #ai
+repadd "Blockwave Labs" https://github.com/minikwave/x402-evidence-check #developer-tool #ai
+repadd "Blockwave Labs" https://github.com/minikwave/payment-evidence-spec #documentation
+repadd "Blockwave Labs" https://github.com/minikwave/stablecoin-settlement-conformance #developer-tool
+repadd "Blockwave Labs" https://github.com/minikwave/softledger-mcp #developer-tool #ai
+repadd "Blockwave Labs" https://github.com/minikwave/blockwave-replay #developer-tool
+repadd "Blockwave Labs" https://github.com/minikwave/blockwave-modules #documentation
+repadd "Blockwave Labs" https://github.com/minikwave/agent-procurement-evidence #documentation #ai
+repadd "Blockwave Labs" https://github.com/minikwave/agentshop-verify #application #ai
+repadd "Blockwave Labs" https://github.com/minikwave/arc-evidence-check #developer-tool
+repadd "Blockwave Labs" https://github.com/minikwave/quote-to-payout #application
+repadd "Blockwave Labs" https://github.com/minikwave/receipt-lab #developer-tool #ai
+repadd "Blockwave Labs" https://github.com/minikwave/stellar-x402-rwa-gate #developer-tool
+repadd "Blockwave Labs" https://github.com/minikwave/ucan-receipt-loop #documentation #developer-tool
+repadd "Blockwave Labs" https://github.com/minikwave/erc-xxxx #documentation
+repadd "Blockwave Labs" https://github.com/minikwave/bnb-confidential-intent-pay #application
+repadd "Blockwave Labs" https://github.com/minikwave/bnb-nym-x402-relay #application
+repadd "Blockwave Labs" https://github.com/minikwave/bnb-shielded-invoice #application
+repadd "Blockwave Labs" https://github.com/minikwave/wave-research-funding-gaps #documentation
+repadd "Blockwave Labs" https://github.com/minikwave/wave-research-cmc-demo #developer-tool
+repadd "Blockwave Labs" https://github.com/minikwave/softagent-examples #example
+repadd "Blockwave Labs" https://github.com/minikwave/softagent-qnx-build-review #developer-tool
+repadd "Blockwave Labs" https://github.com/minikwave/softagent-report-recovery #developer-tool
+repadd "Blockwave Labs" https://github.com/minikwave/softaccess-demo #documentation
+repadd "Blockwave Labs" https://github.com/minikwave/nxtn-receipts #developer-tool
+repadd "Blockwave Labs" https://github.com/minikwave/receiver-verdict-second-impl #developer-tool
+repadd "Blockwave Labs" https://github.com/minikwave/heatwave-denominator-kit #developer-tool
