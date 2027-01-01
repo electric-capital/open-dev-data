@@ -1,0 +1,31 @@
+-- Bitcoin 2050 (https://bitcoin2050.org): a Bitcoin full node in Rust, its libraries, and SHRINCS in C and Rust
+repadd Bitcoin https://github.com/bitcoin-2050/node #protocol
+repadd Bitcoin https://github.com/bitcoin-2050/block-codec
+repadd Bitcoin https://github.com/bitcoin-2050/block-files
+repadd Bitcoin https://github.com/bitcoin-2050/block-template
+repadd Bitcoin https://github.com/bitcoin-2050/compact-encoding
+repadd Bitcoin https://github.com/bitcoin-2050/consensus
+repadd Bitcoin https://github.com/bitcoin-2050/cookbook
+repadd Bitcoin https://github.com/bitcoin-2050/docs
+repadd Bitcoin https://github.com/bitcoin-2050/ipc
+repadd Bitcoin https://github.com/bitcoin-2050/mempool-cluster
+repadd Bitcoin https://github.com/bitcoin-2050/miniscript
+repadd Bitcoin https://github.com/bitcoin-2050/obfuscation
+repadd Bitcoin https://github.com/bitcoin-2050/p2p
+repadd Bitcoin https://github.com/bitcoin-2050/p521-schnorr
+repadd Bitcoin https://github.com/bitcoin-2050/p521-schnorr-proofs
+repadd Bitcoin https://github.com/bitcoin-2050/p521-schnorr-rs
+repadd Bitcoin https://github.com/bitcoin-2050/partial-archives
+repadd Bitcoin https://github.com/bitcoin-2050/primitives
+repadd Bitcoin https://github.com/bitcoin-2050/private-line
+repadd Bitcoin https://github.com/bitcoin-2050/script
+repadd Bitcoin https://github.com/bitcoin-2050/shrincs
+repadd Bitcoin https://github.com/bitcoin-2050/shrincs-proofs
+repadd Bitcoin https://github.com/bitcoin-2050/shrincs-rs
+repadd Bitcoin https://github.com/bitcoin-2050/snapshot
+repadd Bitcoin https://github.com/bitcoin-2050/swiftsync
+repadd Bitcoin https://github.com/bitcoin-2050/timed-stream
+repadd Bitcoin https://github.com/bitcoin-2050/utxo-store
+repadd Bitcoin https://github.com/bitcoin-2050/validation
+repadd Bitcoin https://github.com/bitcoin-2050/zmtp
+repadd Bitcoin https://github.com/bitcoin-2050/zstd
