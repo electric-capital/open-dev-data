@@ -9,11 +9,51 @@ repadd Nano https://github.com/appditto/pippin_nano_wallet
 repadd Nano https://github.com/Nault/Nault
 -- RsNano: full Nano node written in Rust
 repadd Nano https://github.com/rsnano-node/rsnano-node
--- NanoLooker: Nano block explorer
-repadd Nano https://github.com/running-coder/nanolooker
 -- Nano.Community: community documentation and resources for the Nano protocol
 repadd Nano https://github.com/mistakia/nano-community
 -- nanocurrency-web: client-side JS toolkit for Nano wallets and block signing
 repadd Nano https://github.com/numsu/nanocurrency-web-js
 -- Nano Ticker: real-time Nano network health statistics
 repadd Nano https://github.com/Joohansson/nanoticker
+-- Active Nano wallets, SDKs, payment and x402 tools, node tooling and ecosystem sites
+repadd Nano https://github.com/Kaiak/kaiak-wallet #wallet
+repadd Nano https://github.com/ObsidiaHQ/xnap #wallet
+repadd Nano https://github.com/cbrunnkvist/NanoNymNault #wallet
+repadd Nano https://github.com/TruckerMatt/webnano #wallet
+repadd Nano https://github.com/2xxn/simple-nano-wallet #wallet
+repadd Nano https://github.com/CamoNano/nanopyrs #sdk
+repadd Nano https://github.com/OpenRai/nano-core #sdk
+repadd Nano https://github.com/OpenRai/ows-nano #sdk
+repadd Nano https://github.com/nanoswap/basicnanoclient #sdk
+repadd Nano https://github.com/mistakia/ed25519-blake2b #sdk
+repadd Nano https://github.com/dungvn3000/jano #sdk
+repadd Nano https://github.com/Nikita-Sherstnev/xno-connect #sdk
+repadd Nano https://github.com/gr0vity-dev/nanows #sdk
+repadd Nano https://github.com/CasualSecurityInc/nano-rspow #sdk
+repadd Nano https://github.com/x402nano/exact #agentic-commerce
+repadd Nano https://github.com/x402nano/schemes #agentic-commerce
+repadd Nano https://github.com/x402nano/facilitator #agentic-commerce
+repadd Nano https://github.com/TruckerMatt/nano402 #agentic-commerce
+repadd Nano https://github.com/OpenRai/RaiFlow #developer-tool
+repadd Nano https://github.com/OpenRai/Standards #protocol
+repadd Nano https://github.com/OpenRai/nano-snapshot-swarm #protocol
+repadd Nano https://github.com/nanopay/nanopay.me #developer-tool
+repadd Nano https://github.com/Mnpezz/nanopay.me_woo_payment_plugin #developer-tool
+repadd Nano https://github.com/Mnpezz/SplitRoute-Woo-Payment #developer-tool
+repadd Nano https://github.com/Mnpezz/splitRoute-Woo-POS #developer-tool
+repadd Nano https://github.com/jnki/nano-stream-tip #developer-tool
+repadd Nano https://github.com/kilkelly/nano-donate #developer-tool
+repadd Nano https://github.com/nanobazaar/nanobazaar #developer-tool
+repadd Nano https://github.com/gr0vity-dev/nano-proxy-py #developer-tool
+repadd Nano https://github.com/dev-ptera/nano-rpc-proxy #developer-tool
+repadd Nano https://github.com/nano-trade/rpcproxy #developer-tool
+repadd Nano https://github.com/mistakia/nano-node-setup #developer-tool
+repadd Nano https://github.com/jaumebosch/nano-pulse #developer-tool
+repadd Nano https://github.com/gargakk/NanoWS2812B-Notifier #developer-tool
+repadd Nano https://github.com/ObsidiaHQ/nano-casa
+repadd Nano https://github.com/BrazyDevelopment/nanomap
+repadd Nano https://github.com/Corican/nanodir
+repadd Nano https://github.com/paypur/nano_explorer
+repadd Nano https://github.com/nanodrop/nanodrop.io
+repadd Nano https://github.com/lol-my-id/nano-faucet
+repadd Nano https://github.com/lol-my-id/nano-faucet-backend
