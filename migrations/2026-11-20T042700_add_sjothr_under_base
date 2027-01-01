@@ -1,0 +1,4 @@
+-- Sjothr: protocol where a company tokenizes its business and raises capital in USDC on Base.
+-- Website: https://sjothr.xyz
+ecoadd Sjothr
+ecocon Base Sjothr
