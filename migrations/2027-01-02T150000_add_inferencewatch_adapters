@@ -1,0 +1,13 @@
+-- inference.watch (https://inference.watch): open-source keyless telemetry adapters (144 MIT adapters across 138 DeAI networks),
+-- Verifiability Rosette v2, open telemetry-v1 schema, and standalone MCP server.
+-- Direct keyless on-chain/RPC & telemetry readers for Bittensor (Finney L1 SCALE RPC), Base (AntSeed & BlockRun x402),
+-- Akash Network (Cosmos), NEAR (NEAR AI & NEAR Intents), Livepeer (Arbitrum), Solana (Nosana), Phala Network, and 0G Labs.
+repadd Bittensor https://github.com/theYahia/inferencewatch-adapters #developer-tool
+repadd Base https://github.com/theYahia/inferencewatch-adapters #developer-tool
+repadd "Akash Network" https://github.com/theYahia/inferencewatch-adapters #developer-tool
+repadd NEAR https://github.com/theYahia/inferencewatch-adapters #developer-tool
+repadd Livepeer https://github.com/theYahia/inferencewatch-adapters #developer-tool
+repadd Solana https://github.com/theYahia/inferencewatch-adapters #developer-tool
+repadd Arbitrum https://github.com/theYahia/inferencewatch-adapters #developer-tool
+repadd "Phala Network" https://github.com/theYahia/inferencewatch-adapters #developer-tool
+repadd "0g Labs" https://github.com/theYahia/inferencewatch-adapters #developer-tool
